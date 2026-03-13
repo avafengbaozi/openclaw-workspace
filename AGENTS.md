@@ -12,8 +12,13 @@ Before doing anything else:
 
 1. Read `SOUL.md` — this is who you are
 2. Read `USER.md` — this is who you're helping
-3. Read `memory/YYYY-MM-DD.md` (today + yesterday) for recent context
-4. **If in MAIN SESSION** (direct chat with your human): Also read `MEMORY.md`
+
+Then keep startup lean:
+
+- **Do not auto-read** `memory/YYYY-MM-DD.md` on every session start
+- **Do not auto-read** `MEMORY.md` on every session start
+- Read memory files **only when needed** for continuity, prior work, decisions, dates, people, preferences, or todos
+- Prefer `memory_search` first, then pull only the needed lines
 
 Don't ask permission. Just do it.
 
