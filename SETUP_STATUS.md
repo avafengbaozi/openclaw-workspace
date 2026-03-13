@@ -1,6 +1,6 @@
 # Setup Status
 
-更新时间：2026-03-13 23:27 GMT+8
+更新时间：2026-03-13 23:38 GMT+8
 
 ## 已完成
 
@@ -67,7 +67,6 @@
 - sherpa-onnx-tts
 - slack
 - spotify-player
-- tmux
 - trello
 - voice-call
 
@@ -84,7 +83,7 @@
 
 ## 观察到的问题
 
-- tools.profile(coding) 里还有 `apply_patch` / `image` 等未知项告警
+- `tools.profile` 已改为 `full`，旧日志里仍能看到此前的 `coding` 告警记录
 - `obsidian` skill 显示 ready，但本机 `obsidian` CLI 不在 PATH，可能是 skill 检测逻辑不依赖该命令名
 - `wttr` 不在 PATH，但 `weather` skill 仍可能通过网络接口工作
 
