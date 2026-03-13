@@ -6,7 +6,7 @@ _Learn about the person you're helping. Update this as you go._
 - **What to call them:** Ava
 - **Pronouns:** _(optional)_
 - **Timezone:** Asia/Shanghai
-- **Notes:** 刚认识，称呼是 Ava。
+- **Notes:** 刚认识，称呼是 Ava。偏好少废话、尽量节省 Token、回答更简洁。
 
 ## Context
 
