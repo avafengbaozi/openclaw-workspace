@@ -43,3 +43,26 @@ Docker build fails on Apple Silicon due to platform mismatch
 
 ---
 
+## [LRN-20260313-001] correction
+
+**Logged**: 2026-03-13T22:52:00+08:00
+**Priority**: medium
+**Status**: pending
+**Area**: config
+
+### Summary
+When judging Feishu capabilities, do not rely only on the currently visible skill list; verify actual registered plugins/tools via runtime status when possible.
+
+### Details
+I initially told the user that Feishu chat/message communication was not clearly available because the loaded skill list only showed Feishu doc/drive/wiki/perm-related skills. Later, `openclaw status` and hook command output showed `feishu_chat` was actually registered and the Feishu channel was configured OK. The earlier answer was too conservative and incomplete.
+
+### Suggested Action
+For future Feishu capability checks, run `openclaw status` or inspect runtime plugin registration before claiming chat capability is unavailable.
+
+### Metadata
+- Source: user_feedback
+- Related Files: .learnings/LEARNINGS.md
+- Tags: feishu, capability-detection, correction
+
+---
+
