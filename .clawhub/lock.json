@@ -4,6 +4,14 @@
     "self-improving-agent": {
       "version": "3.0.1",
       "installedAt": 1773413352488
+    },
+    "Summarize": {
+      "version": "1.0.0",
+      "installedAt": 1773414683732
+    },
+    "agent-browser": {
+      "version": "0.2.0",
+      "installedAt": 1773415154179
     }
   }
 }
