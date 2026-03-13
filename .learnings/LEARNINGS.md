@@ -66,3 +66,26 @@ For future Feishu capability checks, run `openclaw status` or inspect runtime pl
 
 ---
 
+## [LRN-20260313-002] correction
+
+**Logged**: 2026-03-13T23:12:30+08:00
+**Priority**: high
+**Status**: pending
+**Area**: config
+
+### Summary
+When a pairing request is detected, immediately surface the approval path to the user instead of only reporting that a pairing event exists.
+
+### Details
+I found the Feishu pairing request in logs but initially only reported that a pairing event happened and focused on scope/config diagnosis. I did not proactively tell the user that they could approve it with `openclaw pairing list feishu` / `openclaw pairing approve feishu <code> --notify`, nor did I immediately check pending pairing requests. That created unnecessary confusion and delay.
+
+### Suggested Action
+For future channel pairing incidents: after detecting a pairing request, check `openclaw pairing list <channel>` right away and tell the user the exact next step (or offer to approve it immediately if they want).
+
+### Metadata
+- Source: user_feedback
+- Related Files: .learnings/LEARNINGS.md
+- Tags: pairing, feishu, workflow, correction
+
+---
+
