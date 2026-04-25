@@ -28,3 +28,7 @@
 
 ## 提醒事项列表
 家庭 / 提醒事项 / 学习计划 / 工作 / 读书社 / 健身 / 睡眠时间
+
+## GitHub
+- Username: avafengbaozi
+- `gh auth status` 未登录
