@@ -1,40 +1,30 @@
 # TOOLS.md - Local Notes
 
-Skills define _how_ tools work. This file is for _your_ specifics — the stuff that's unique to your setup.
+## 已验证可用的工具
 
-## What Goes Here
+| 工具 | 状态 | 备注 |
+|------|------|------|
+| Apple Calendar | ✅ 可读可写 | osascript |
+| Apple Reminders | ✅ 可读可写 | remindctl，Full access |
+| Apple Notes | ✅ 可读可写 | memo |
+| Feishu | ✅ 已配置 | default 账号 OK |
+| himalaya / gog | ✅ 可用 | 邮件/日历/云盘 |
+| browser (Chrome) | ✅ 已装 | cdp port 18800 |
+| weather | ✅ 可用 | wttr.in（3天）+ Open-Meteo（16天预报，免key） |
+| tavily | ⚠️ 未配置 | API key 缺失 |
 
-Things like:
+## 模型配置
+- 默认任务：MiniMax (minimax/MiniMax-M2)
+- 复杂任务 / Fallback：GPT-5.4 (openai-codex)
 
-- Camera names and locations
-- SSH hosts and aliases
-- Preferred voices for TTS
-- Speaker/room names
-- Device nicknames
-- Anything environment-specific
+## macOS 快捷路径
+- OpenClaw workspace：`~/.openclaw/workspace`
+- Gateway 日志：`~/.openclaw/logs/gateway.log`
+- Agents：`~/.openclaw/agents/main/sessions/`
+- Cron jobs：`~/.openclaw/cron/jobs.json`
 
-## Examples
+## 日历（Apple Calendar 中文名）
+工作 / 健身 / 家庭 / 鹏程姐宝宝生日 / 大麦 / 学习 / 睡眠 / 计划的提醒事项 / 生日 / 中国大陆节假日 / Siri建议
 
-```markdown
-### Cameras
-
-- living-room → Main area, 180° wide angle
-- front-door → Entrance, motion-triggered
-
-### SSH
-
-- home-server → 192.168.1.100, user: admin
-
-### TTS
-
-- Preferred voice: "Nova" (warm, slightly British)
-- Default speaker: Kitchen HomePod
-```
-
-## Why Separate?
-
-Skills are shared. Your setup is yours. Keeping them apart means you can update skills without losing your notes, and share skills without leaking your infrastructure.
-
----
-
-Add whatever helps you do your job. This is your cheat sheet.
+## 提醒事项列表
+家庭 / 提醒事项 / 学习计划 / 工作 / 读书社 / 健身 / 睡眠时间

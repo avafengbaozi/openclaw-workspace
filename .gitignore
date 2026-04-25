@@ -1,0 +1,11 @@
+tmp/
+memory/.dreams/
+memory/2026-03-*.md
+memory/2026-04-*.md
+memory/work-plan.md
+skills/
+.clawhub/
+.openclaw/workspace-state.json
+.learnings/
+*.log
+.DS_Store
